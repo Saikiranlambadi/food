@@ -1,7 +1,6 @@
 {
   "version": 2,
+  "buildCommand": "",
   "outputDirectory": "frontend",
-  "rewrites": [
-    { "source": "/api/submit", "destination": "/api/submit.js" }
-  ]
+  "framework": null
 }
