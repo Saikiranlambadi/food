@@ -289,9 +289,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 // Log to console (for testing)
                 console.log('Reservation Details:', reservationDetails);
                 
-                // Use local Express API when running locally (any port), else use Netlify Functions
-                const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-                const apiUrl = isLocal ? '/api/submit' : '/.netlify/functions/submit';
+                // Use API route for both local and Vercel environments
+                const apiUrl = '/api/submit';
                 
                 // Send to backend API
                 fetch(apiUrl, {
