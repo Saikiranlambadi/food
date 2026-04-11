@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const data = { name, email, phone, message: messageText };
             console.log('Reservation Details:', data);
 
-            // Use relative path - works on Vercel and local dev server
+            // Use relative path - works on Vercel
             const apiUrl = '/api/submit';
 
             fetch(apiUrl, {
