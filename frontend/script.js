@@ -30,9 +30,8 @@ document.addEventListener('DOMContentLoaded', function () {
             const data = { name, email, phone, message: messageText };
             console.log('Reservation Details:', data);
 
-            // Use local node server if running on Live Server (port 5500), otherwise use Netlify functions
-            const isLocalLiveServer = window.location.port === '5500' || window.location.port === '5501';
-            const apiUrl = isLocalLiveServer ? 'http://localhost:5000/api/submit' : '/.netlify/functions/submit';
+            // Use relative path - works on Vercel and local dev server
+            const apiUrl = '/api/submit';
 
             fetch(apiUrl, {
                 method: 'POST',
